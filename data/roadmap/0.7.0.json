@@ -1,7 +1,7 @@
 {
   "version": "0.7.0",
-  "status": "planned",
-  "date_range": "Q1 2027",
+  "status": "in-progress",
+  "date_range": "Q4 2026",
   "title": {
     "ru": "Новый виджет, Система подсказок в UI, Система горячих клавиш; ",
     "en": "New widget, the UI's tooltip system, the software's hotkey system"
