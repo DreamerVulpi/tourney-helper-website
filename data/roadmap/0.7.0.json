@@ -1,23 +1,41 @@
 {
   "version": "0.7.0",
-  "status": "in-progress",
-  "date_range": "Q4 2026",
+  "status": "testing",
+  "date_range": "11 2026",
   "title": {
-    "ru": "Новый виджет, Система подсказок в UI, Система горячих клавиш; ",
-    "en": "New widget, the UI's tooltip system, the software's hotkey system"
+    "ru": "Виджет очереди, хаб виджетов, работа в локальной сети, подсказки и горячие клавиши",
+    "en": "Queue widget, widget hub, local network support, tooltips, and hotkeys"
   },
   "details": {
     "ru": [
-        "Новый виджет \"Электронная очередь\";",
-        "Система подсказок в UI;",
-        "Система горячих клавиш в ПО;",
-        "Улучшения использования UI, исправление багов и другое;"
+        "Добавлен новый виджет: виджет очереди. Имеет 5 режимов: онлайн, оффлайн, дуэли, лобби и испытание. Отличаются оформлением, подходом работы и для каких целей применять. Присутствует возможность добавлять участников через инструмент \"База данных игроков\". Помимо этого присутствует в режимах \"Дуэли\", \"Лобби\", \"Испытание\" система баллов, которую можно настроить под себя, а позже вывести результаты визуально на виджете и текстовых файлах. Можно текстовым списком загрузить участников;",
+        "Добавлена возможность использовать виджеты в одной локальной сети;",
+        "Изменены ссылки на виджеты. Теперь они гораздо короче и удобнее для ввода;",
+        "Добавлен общий хаб виджетов. Теперь при запуске хотя бы 1 виджета появляется доступ к хабу, о чем уведомит приложение. Данная опция будет полезна тем, кто захочет использовать виджеты на телевизоре или большом экране;",
+        "Добавлена система подсказок для всех инструментов, полей и областей, над которыми у пользователя могут возникнуть вопросы по использованию;",
+        "Добавлена возможность обрезать (кропить) изображение перед добавлением в виджет;",
+        "Добавлена страница настроек приложения;",
+        "Добавлена система горячих клавиш и возможность изменить под себя, а также отключить;",
+        "Добавлена возможность менять масштаб интерфейса приложения в странице настроек;",
+        "Добавлена возможность указать конкретный формат боев (FT, BO или все);",
+        "Добавлена возможность скрыть панель с логами, но в таком случае вся информация о ходе работы приложения будет в окне настроек в разделе \"Логи\";",
+        "Добавлена возможность в виджете очков использовать тег вместе с флагом как дополнение, а не по приоритету;",
+        "Добавлена возможность синхронизации виджета очков с виджетом очереди;"
     ],
     "en": [
-        "New \"Electronic Queue\" widget;",
-        "The UI's tooltip system;",
-        "The software's hotkey system",
-        "UI improvements, bug fixes, and more;"
+        "A new widget has been added: Electronic queue widget. It has 5 modes: online, offline, duels, lobby, and challenge. They differ in design, functionality, and intended use. You can add participants using the \"Player Database\" tool. In addition, the \"Duel,\" \"Lobby\" and \"Trial\" modes feature a scoring system that you can customize to your liking and later display the results visually on a widget and in text files. You can upload participants via a text list;",
+        "Added the ability to use widgets on the same local network;",
+        "The links to the widgets have been changed. They are now much shorter and easier to type;",
+        "Added a general widget hub. Now, when at least one widget is launched, access to the hub becomes available, and the app will notify you of this. This option will be useful for those who want to use widgets on a TV or large screen;",
+        "Added a tooltip system for all tools, fields, and areas where users may have questions about usage;",
+        "Added the ability to crop an image before adding it to a widget;",
+        "Added an app settings page;",
+        "Added a system of hotkeys, along with the ability to customize them or disable them;",
+        "Added the ability to change the app interface scale in the settings page;",
+        "Added the ability to specify a specific battle format (FT, BO, or all);",
+        "Added the ability to hide the log panel; however, in this case, all information about the app's operation will be available in the \"Logs\" section of the settings window;",
+        "Added the ability to use a tag alongside a flag in the score widget as a supplement rather than as a priority;",
+        "Added the ability to sync the points widget with the queue widget;"
     ]
   }
 }
