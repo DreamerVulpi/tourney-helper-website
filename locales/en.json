@@ -45,7 +45,17 @@
   },
   "contacts": {
     "title": "Contacts",
-    "lead": "Get in touch with the author"
+    "lead": "Get in touch with the project team",
+    "members": {
+      "dreamervulpi": {
+        "role": "Project creator and programmer",
+        "stack": "Golang developer"
+      },
+      "kepartem": {
+        "role": "Tester",
+        "stack": "C++ developer"
+      }
+    }
   },
   "support": {
     "title": "Support",
