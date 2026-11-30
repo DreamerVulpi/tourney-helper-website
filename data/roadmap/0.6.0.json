@@ -3,7 +3,6 @@
   "status": "released",
   "date_range": "2026-11-14",
   "download_url": "https://github.com/DreamerVulpi/tourney-helper/releases/download/v0.6.0/TourneyHelper-v0.6.0-Windows-x64.zip",
-  "current": true,
   "title": {
     "ru": "Новый виджет, улучшение функционала виджета сетки, улучшение ПО",
     "en": "New widget, improvements to the bracket widget's functionality, software improvements"

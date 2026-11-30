@@ -83,8 +83,32 @@
             "en": "Widgets"
         },
         "description": {
-            "ru": "Визуализация турнирных сеток и счета игроков со встроенным глубоким инструментарием и возможностью менять под свой дизайн",
-            "en": "Visualization of tournament brackets and player scores with deep built-in tools and the ability to customize the design"
+            "ru": "Визуализация турнирных сеток, счетов игроков, отображение очереди со встроенным глубоким инструментарием и возможностью менять под свой дизайн",
+            "en": "Visualization of tournament brackets, player scores, and queues with deep built-in tools and the ability to customize the design"
+        }
+    },
+    {
+        "id": "widgetRemoteControl",
+        "icon": "monitor-smartphone",
+        "title": {
+            "ru": "Удалённое управление виджетами",
+            "en": "Remote widget control"
+        },
+        "description": {
+            "ru": "Запустите виджет на компьютере, управляйте его панелью настроек со смартфона или планшета и выводите результат на большой экран — всё в одной локальной сети. Изменения синхронизируются на всех устройствах, где открыта панель настроек",
+            "en": "Launch a widget on your computer, control its settings panel from a smartphone or tablet, and display the result on a big screen — all within the same local network. Changes stay in sync across every device with the settings panel open"
+        }
+    },
+    {
+        "id": "widgetHub",
+        "icon": "layout-dashboard",
+        "title": {
+            "ru": "Хаб виджетов",
+            "en": "Widget hub"
+        },
+        "description": {
+            "ru": "При запуске любого виджета открывается главная страница виджетов: она показывает статусы запущенных виджетов и позволяет открыть их панели настроек. Отсюда же можно добавить док-панели виджетов в OBS",
+            "en": "Launching any widget opens the widget hub: it shows the status of running widgets and lets you open their settings panels. You can also add widget dock panels to OBS from there"
         }
     },
     {
@@ -114,6 +138,21 @@
         "description": {
             "ru": "Виджет счетов представляет собой отображение игроков/команд с игровыми очками. Поддерживается настройка плашек, шрифтов, форматов матча, масштаб, отступы, отметка ресета, логотипы команд и флагов, а также динамическая верстка текста согласно размерам плашек",
             "en": "The scoreboard widget displays players/teams with their game points. It supports customization of plates, fonts, match formats, scale, spacing, reset marks, team logos and flags, as well as dynamic text layout according to plate sizes"
+        }
+    },
+    {
+        "id": "widgetElectronicQueue",
+        "icon": "list-ordered",
+        "image": "data/img/electronic-queue-widget.png",
+        "imageFit": "contain",
+        "title": {
+            "ru": "Виджет очереди",
+            "en": "Electronic queue widget"
+        },
+        "category": "widgets",
+        "description": {
+            "ru": "Виджет очереди представляет из себя отображение таблиц очереди ожидания участников мероприятия. Имеется функционал по матчам для звукового уведомления, выделению на прямую трансляцию и работу в 5 режимах: онлайн или оффлайн мероприятие, дуэли, лобби, испытания. Также присутсвует интеграция с инструментом \"База данных игроков\" и поддержка добавления списков участников текстовым файлом в режимах лобби и испытания для удобства",
+            "en": "The Electric Queue Widget displays tables showing the waiting queues for event participants. It includes match-specific features such as audio notifications, live stream highlighting, and support for five modes: online or offline events, duels, lobbies, and challenges. It also integrates with the \"Player Database\" tool and supports importing participant lists via text files in lobby and challenge modes for added convenience"
         }
     }
 ]
