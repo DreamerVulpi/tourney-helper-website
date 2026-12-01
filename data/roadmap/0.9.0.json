@@ -9,10 +9,14 @@
   "details": {
     "ru": [
         "Добавление встроенного функционала для кастомизации тем виджетов;",
+        "Дальнейшее расширение функциональных возможностей виджета \"Сетки\";",
+        "Очистка панелей настроек виджетов от кастомизации (т.к кастомизация будет вынесена в отдельный инструмент);",
         "Улучшения использования UI, исправление багов и другое;"
     ],
     "en": [
         "Adding built-in functionality for customizing widget themes;",
+        "Further expansion of the \"Bracket\" widget's functionality;",
+        "Remove customization options from the widget settings panels (since customization will be moved to a separate tool);",
         "UI improvements, bug fixes, and more;"
     ]
   }

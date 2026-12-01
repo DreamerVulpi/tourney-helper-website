@@ -1,0 +1,27 @@
+{
+  "version": "0.10.0",
+  "status": "planned",
+  "date_range": "Q1-Q2 2027",
+  "title": {
+    "ru": "Расширение функциональных возможностей виджетов, поддержка Twitch, новые виджеты",
+    "en": "Expanded widget functionality, Twitch support, new widgets"
+  },
+  "details": {
+    "ru": [
+        "Добавление поддержки интеграции Twitch;",
+        "Дальнейшее расширение функциональных возможностей виджета \"Очков\";",
+        "Дальнейшее расширение функциональных возможностей виджета \"Очереди\";",
+        "Добавление нового виджета \"Рулетки\";",
+        "Добавление нового виджета \"VS\";",
+        "Улучшения использования UI, исправление багов и другое;"
+    ],
+    "en": [
+        "Adding integration support Twitch;",
+        "Further Expansion of the \"Scoreboard\" widget's functionality;",
+        "Further Expansion of the \"Electronic queue\" widget's functionality;",
+        "Adding a new \"Roulette\" widget;",
+        "Adding a new \"VS\" widget;",
+        "UI improvements, bug fixes, and more;"
+    ]
+  }
+}
