@@ -95,8 +95,8 @@
             "en": "Remote widget control"
         },
         "description": {
-            "ru": "Запустите виджет на компьютере, управляйте его панелью настроек со смартфона или планшета и выводите результат на большой экран — всё в одной локальной сети. Изменения синхронизируются на всех устройствах, где открыта панель настроек",
-            "en": "Launch a widget on your computer, control its settings panel from a smartphone or tablet, and display the result on a big screen — all within the same local network. Changes stay in sync across every device with the settings panel open"
+            "ru": "Запустите виджет на компьютере, управляйте его панелью настроек со смартфона или планшета и выводите результат на большой экран — всё в одной локальной сети. Изменения синхронизируются на всех устройствах",
+            "en": "Launch a widget on your computer, control its settings panel from a smartphone or tablet, and display the result on a big screen — all within the same local network. Changes stay in sync across every device"
         }
     },
     {
