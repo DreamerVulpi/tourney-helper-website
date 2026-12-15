@@ -1,23 +1,35 @@
 {
   "version": "0.8.0",
-  "status": "in-progress",
+  "status": "testing",
   "date_range": "Q1 2027",
   "title": {
-    "ru": "Переработка инструмента \"Рассылка уведомлений\", улучшение инструмента \"База данных игроков\", поддержка новых интеграций",
-    "en": "Redesign of the \"Notification mailing\" tool, improvements to the \"Player Database\" tool, support for new integrations"
+    "ru": "Рассылка приглашений, Хранилище данных, Challonge и Telegram, новое логирование и улучшения виджета очереди",
+    "en": "Invitation Mailing, Data Storage, Challonge and Telegram, new logging, and queue widget improvements"
   },
   "details": {
     "ru": [
-        "Переработка инструмента \"Рассылка уведомлений\". Расширение функционала и оптимизация;",
-        "Улучшение инструмента \"База данных игроков\". Расширение функционала.",
-        "Новые интеграции: Challonge, Toornament, Telegram, Email;",
-        "Улучшения использования UI, исправление багов и другое;"
+        "Переработан инструмент \"Рассылка уведомлений\". Теперь называется \"Рассылка приглашений\", возможно изменить структуру приглашения (менять расположение разделов/полей и их скрывать в случае ненадобности), изменения по данным применяется в реальном времени без необходимости перезапуска рассылки, мониторинг рассылки сохраняется в базе данных, возможность использовать несколько разных методов отправки одновременно, использовать несколько OAuth клиентов одного метода отправки как резервные источники, скорость рассылки была повышена в обычном режиме;",
+        "Добавлена возможность участнику отказаться от участия по нажатию кнопки отказа в приглашении. В приложение поступит заявка на получение дисквалификации, которую организатор сможет отследить и обработать;",
+        "Добавлены слоты в инструменте \"Рассылка приглашений\" (аналогичная логика как у виджетов) для большего удобства;",
+        "Добавлена поддержка турнирной платформы Challonge. В связи с малым количеством данных API используется поиск контактов игроков по игровому никнейму 1 к 1. Виджет сетки также может работать с данной платформой, но в рамках встроенного решения от Challonge;",
+        "Добавлена поддержка мессенджера Telegram для рассылки. Для корректной рассылки потребуется создать группу со своим ботом. Далее после запуска рассылки бот публикует пост о старте рассылки, где необходимо за 1-2 интеракции подписаться на рассылку пользователю (такие правила у мессенджера);",
+        "Переработан инструмент \"База данных игроков\". Теперь называется \"Хранилище данных\", текущая база данных игроков теперь относятся к данным игроков, появились новые базы данных хранения: теги (команды/спонсоры), уведомления (статистика по уведомлениям из инструмента \"Рассылка приглашений\"), мониторинг (статистика по каналам инструмента \"Рассылка приглашений\"), добавлена опция многофункциональной фильтрации данных, добавлены поля электронной почты и номера телефона в сущности игрока, столбец \"Контакты\" у игрока теперь содержит все данные в компактном формате с возможностью скопировать данные по отдельности или все вместе;",
+        "Переработана система логирования в приложении. Теперь у каждого лога указывается принадлежность к инструменту/виджету, хранятся не только одним общим файлом а в папке, для каждого инструмента/виджета имеется свой файл с логами. Благодаря данному подходу будет намного проще тестировать и отслеживать недоработки в дальнейшем. Также в случае отключения окна с логами в настройках приложения теперь имеется небольшая система уведомлений в правом нижнем углу, до 3 записей одновременно с постепенным очищением. При необходимости уведомление лога можно просмотреть подробно;",
+        "Добавлена поддержка загрузки списка матчей через турнирную платформу или своим файлом в виджет электронной очереди в режимах \"Онлайн\" и \"Оффлайн\";",
+        "Добавлена поддержка механики drag-and-drop в виджет электронной очереди в режимах \"Онлайн\" и \"Оффлайн\";",
+        "Исправлены ошибки с синхронизацией виджетов очков и электронной очереди по механике смены сторон, множества матчей на трансляцию и визуальным отображением в интерфейсе приложения;"
     ],
     "en": [
-        "Redesign of the \"Send Notifications\" tool. Expansion of functionality and optimization;",
-        "Improvements to the \"Player Database\" tool. Expanded functionality.",
-        "New integrations: Challonge, Toornament, Telegram, Email;",
-        "UI improvements, bug fixes, and more;"
+        "The \"Sending Notifications\" tool has been redesigned. It is now called \"Sending invitations\"; you can customize the invitation layout (rearrange sections/fields and hide them if not needed), and changes to the data are applied in real time without having to restart the mailout. send tracking data is saved in the database; you can use several different sending methods simultaneously and use multiple OAuth clients for a single sending method as backup sources; the sending speed has been increased in normal mode;",
+        "Added the ability for a participant to decline participation by clicking the \"Decline\" button in the invitation. A request for disqualification will be sent to the app, which the organizer can track and process;",
+        "Added slots to the \"Sending invitations\" tool (using the same logic as widgets) for greater convenience;",
+        "Added support for the Challonge tournament platform. Due to the small amount of data, the API uses a 1-to-1 search for players’ contacts by in-game nickname. The grid widget can also work with this platform, but only as part of Challonge’s built-in solution;",
+        "Added support for the Telegram messenger for newsletters. To send newsletters correctly, you’ll need to create a group with your bot. After the newsletter is launched, the bot will post a message announcing its start; users must interact with the post 1–2 times to subscribe to the newsletter (these are the messenger’s rules);",
+        "The \"Player Database\" tool has been redesigned. It is now called \"Data Storage\". The current player database now refers to player data, and new storage databases have been added: tags (teams/sponsors), notifications (statistics on notifications from the “Invitation Mailing” tool), monitoring (statistics by channels from the “Invitation Mailing” tool), a multi-functional data filtering option has been added, email and phone number fields have been added to the player entity, and the “Contacts” column for each player now contains all data in a compact format with the option to copy data individually or all at once;",
+        "The app’s logging system has been redesigned. Each log entry now specifies the tool or widget it belongs to, and logs are stored not in a single shared file but in a folder—each tool or widget has its own log file. This approach will make it much easier to test and track issues in the future. Also, if the log window is disabled in the app settings, there is now a small notification system in the lower-right corner that displays up to 3 entries at a time, which are gradually cleared. If necessary, you can view the details of a log notification;",
+        "Added support for uploading a match list via the tournament platform or from a custom file to the electronic queue widget in \"Online\" and \"Offline\" modes;",
+        "Added support for drag-and-drop functionality in the electronic queue widget in \"Online\" and \"Offline\" modes;",
+        "Fixed bugs related to the synchronization of the score and electronic queue widgets regarding side changes, multiple matches per broadcast, and visual display in the app interface;"
     ]
   }
 }
